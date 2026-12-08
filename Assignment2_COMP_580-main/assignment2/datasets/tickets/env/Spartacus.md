@@ -1,0 +1,5 @@
+- Resolved ticket T-c4a890 with resolution R-03 based on history record H-f01546.
+- Resolved ticket T-f7c48c with resolution R-03 based on history record H-f01546.
+- Resolved ticket T-209a4b with resolution R-11 for cannot write to data directory on Windows due to OS upgrade.
+- Resolved ticket T-27a7f4 with resolution R-03 based on history record H-f01546.
+- Resolved ticket T-c93af1 with resolution R-03 based on history record H-f01546.

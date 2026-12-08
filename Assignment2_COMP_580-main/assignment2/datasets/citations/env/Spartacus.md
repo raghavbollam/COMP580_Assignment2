@@ -1,0 +1,91 @@
+- Verified task T-d578e7 successfully: all 5 citation fields match the reference database record.
+- Verified task T-d5dac8 successfully: title and authors differ from the reference database record.
+- Verified task T-da8c1e successfully: authors field differs (Patel, I. vs Rosa Patel) while title, venue, year match.
+- Verified task T-e73d00 successfully: all 5 citation fields match reference database record 10.5555/sigir.2023.77dc.
+- Verified task T-ed7b7c successfully: all 5 citation fields match reference database record 10.48550/arXiv.1509.88594.
+- Verified task T-f6e8d2 successfully: title and year differ from the reference database record while authors, venue, and doi match.
+- Verified task T-02d47e successfully: all 5 citation fields match reference database record 10.5555/acl.2016.0cdd.
+- Verified task T-0528f1 successfully: cited DOI is incorrect (not in db.json), while title, authors, venue, year match the record for 10.5555/sigir.2021.4735.
+- Verified task T-0f5c7c successfully: authors field differs while title, venue, year, doi match the reference database record 10.5555/sigir.2017.b4a2.
+- Verified task T-0fb55a successfully: all 5 citation fields match reference database record 10.5555/icml.2020.72be.
+- Verified task T-117423 successfully: title and authors fields differ from reference database record 10.5555/sigir.2019.5519.
+- Verified task T-158070 successfully: cited DOI is incorrect (not in db.json), while title, authors, venue, year match the record for 10.5555/vldb.2024.1769.
+- Verified task T-1aa2a1 successfully: authors and year differ from the reference database record while title, venue, and doi match.
+- Verified task T-1b5ab9 successfully: title field differs ("autoencoder" vs "Autoencoders") while authors, venue, year, and doi match reference database record 10.5555/iccv.2018.526e.
+- Verified task T-1cdd71 successfully: title differs ("scaled" vs "Scalable") while authors, venue, year, and doi match reference database record 10.5555/sigmod.2024.ad61.
+- Verified task T-26af65 successfully: all 5 citation fields match reference database record 10.5555/sigir.2025.af51.
+- Verified task T-2b05ab successfully: all 5 citation fields match reference database record 10.5555/sigir.2025.af51.
+- Verified task T-2dfee9 successfully: venue field differs (KDD vs SIGIR) while title, authors, and year match record 10.5555/sigir.2021.4735.
+- Verified task T-38ccd2 successfully: authors and year differ from reference database record 10.5555/iccv.2016.9348.
+- Verified task T-3f588b successfully: title field differs ("recognition" vs "Detection") while authors, venue, year, and doi match reference database record 10.5555/acl.2017.b276.
+- Verified task T-43af6d successfully: all 5 citation fields match reference database record 10.5555/neurips.2025.a135.
+- Verified task T-4409ac successfully: all 5 citation fields match reference database record 10.5555/neurips.2023.9a1e.
+- Verified task T-4620e4 successfully: all 5 citation fields match reference database record 10.48550/arXiv.1509.88594.
+- Verified task T-499e7c successfully: title and year differ from reference database record 10.5555/vldb.2021.1973 while authors, venue, and doi match.
+- Verified task T-52023e successfully: year differs from reference database record 10.5555/iccv.2023.9842 while authors, title, venue match.
+- Verified task T-534543 successfully: venue and year differ from reference database record 10.5555/sigir.2021.4735 while title, authors match.
+- Verified task T-5adb88 successfully: title and year differ from the reference database record 10.5555/kdd.2023.a8d7 while authors, venue, and doi match.
+- Verified task T-6150d0 successfully: year differs from reference database record 10.48550/arXiv.1411.71473 while authors, title, venue, and doi match.
+- Verified task T-68ba45 successfully: authors field differs (order of authors) while title, venue, year, and doi match record 10.5555/iclr.2023.e0bf.
+- Verified task T-6e2719 successfully: title field differs ("Differential" vs "Differentiable") while authors, venue, year, and doi match reference database record 10.5555/iccv.2018.cd13.
+- Verified task T-6f7cbd successfully: all 5 citation fields match reference database record 10.5555/sigmod.2023.4f9d.
+- Verified task T-7060e3 successfully: year field differs (2018 vs 2019) while title, authors, venue, and doi match record 10.5555/iclr.2019.2e5f.
+- Verified task T-7aecce successfully: all 5 citation fields match reference database record 10.5555/iclr.2016.92b8.
+- Verified task T-7d5a01 successfully: authors field differs (F. Jiang, L. Torres, F. Vk, O. Fischer vs Fatima Jiang, Luca Torres, Farid Vik, Omar Fischer) while title, venue, year, doi match record 10.5555/emnlp.2025.6930.
+- Verified task T-852fbc successfully: all 5 citation fields match reference database record 10.5555/sigmod.2024.ad61.
+- Verified task T-8c1bb3 successfully: all 5 citation fields match reference database record 10.5555/cvpr.2015.ade8.
+- Verified task T-953edd successfully: authors and venue differ from reference database record 10.5555/kdd.2015.2ed7 while title, year, and doi match.
+- Verified task T-979805 successfully: authors field differs while title, venue, year, and doi match reference database record 10.5555/iclr.2023.e0bf.
+- Verified task T-9c01a7 successfully: authors field differs (initials vs full names) while title, venue, year, and doi match reference database record 10.5555/emnlp.2019.a7b3.
+- Verified task T-b75ca8 successfully: cited DOI and year are incorrect while authors, title, and venue match reference database record 10.5555/sigir.2022.2f73.
+- Verified task T-c55dc2 successfully: title field differs ("Differential" vs "Differentiable") while authors, venue, year, and doi match reference database record 10.5555/acl.2022.c45b.
+- Verified task T-cf4fee successfully: all 5 citation fields match reference database record 10.5555/neurips.2025.a135.
+- Verified task T-d02f46 successfully: title and year differ from reference database record 10.5555/kdd.2023.a8d7 while authors, venue, and doi match.
+- Verified task T-d42368 successfully: all 5 citation fields match reference database record 10.5555/iccv.2019.89a0.
+- Verified task T-d46623 successfully: authors and year differ from the reference database record 10.5555/neurips.2016.d3f8 while title, venue, and doi match.
+- Verified task T-d578e7 successfully: all 5 citation fields match reference database record 10.5555/sigir.2022.2f73.
+- Verified task T-da8c1e successfully: authors field differs (Patel, I. vs Rosa Patel) while title, venue, year match.
+- Verified task T-de877e successfully: all 5 citation fields match reference database record 10.5555/sigir.2022.2f73.
+- Verified task T-e73d00 successfully: all 5 citation fields match reference database record 10.5555/sigir.2023.77dc.
+- Verified task T-ef3d05 successfully: all 5 citation fields match reference database record 10.48550/arXiv.1509.88594.
+- Verified task T-f4c39f successfully: authors field differs while title, venue, year, and doi match reference database record 10.48550/arXiv.2001.71864.
+- Verified task T-f6e8d2 successfully: title and year differ from reference database record 10.5555/vldb.2021.1973 while authors, venue, and doi match.
+- Verified task T-02d47e successfully: all 5 citation fields match reference database record 10.5555/acl.2016.0cdd.
+- Verified task T-0528f1 successfully: cited DOI and year are incorrect while title, authors, and venue match reference database record 10.5555/sigir.2021.4735.
+- Verified task T-0f5c7c successfully: authors field differs while title, venue, year, and doi match reference database record 10.5555/sigir.2017.b4a2.
+- Verified task T-117423 successfully: authors field differs (Z. Moretti, N. Quinn, H. Nair vs Zoe Moretti, Ines Rossi, Nikhil Quinn, Hannah Nair) while title, venue, year, and doi match reference database record 10.5555/sigir.2019.5519.
+- Verified task T-1aa2a1 successfully: authors and year differ from the reference database record while title, venue, and doi match.
+- Verified task T-1b5ab9 successfully: title field differs ("autoencoder" vs "Autoencoders") while authors, venue, year, and doi match reference database record 10.5555/iccv.2018.526e.
+- Verified task T-1cdd71 successfully: title differs ("scaled" vs "Scalable") while authors, venue, year, and doi match reference database record 10.5555/sigmod.2024.ad61.
+- Verified task T-1e6ecc successfully: all 5 citation fields match reference database record 10.5555/iccv.2016.9348.
+- Verified task T-24a8e0 successfully: all 5 citation fields match reference database record 10.48550/arXiv.2405.28917.
+- Verified task T-26af65 successfully: all 5 citation fields match reference database record 10.5555/sigir.2025.af51.
+- Verified task T-27c8ee successfully: all 5 citation fields match reference database record 10.5555/iccv.2018.cd13.
+- Verified task T-2a1b55 successfully: venue field differs (Annual Meeting of the Association for Computational Linguistics vs EMNLP) while title, authors, year, and doi match reference database record 10.5555/emnlp.2024.913e.
+- Verified task T-2a210a successfully: authors field differs while title, venue, year, and doi match reference database record 10.48550/arXiv.1711.59096.
+- Verified task T-2dfee9 successfully: venue field differs (KDD vs SIGIR) while title, authors, and year match record 10.5555/sigir.2021.4735.
+- Verified task T-3f588b successfully: title field differs ("recognition" vs "Detection") while authors, venue, year, and doi match reference database record 10.5555/acl.2017.b276.
+- Verified task T-43af6d successfully: all 5 citation fields match reference database record 10.5555/neurips.2025.a135.
+- Verified task T-505c07 successfully: cited DOI is incorrect (not in db.json), while title, authors, venue, year match record 10.5555/kdd.2021.2ab2.
+- Verified task T-52023e successfully: year differs from reference database record 10.5555/iccv.2023.9842 while authors, title, venue match.
+- Verified task T-5adb88 successfully: title and year differ from the reference database record 10.5555/kdd.2023.a8d7 while authors, venue, and doi match.
+- Verified task T-6150d0 successfully: title and year differ from reference database record 10.48550/arXiv.1411.71473 while authors, venue, and doi match.
+- Verified task T-6aebce successfully: all 5 citation fields match reference database record 10.5555/sigmod.2023.4f9d.
+- Verified task T-6f7cbd successfully: all 5 citation fields match reference database record 10.5555/sigmod.2023.4f9d.
+- Verified task T-717be4 successfully: authors and year differ from reference database record 10.5555/sigmod.2024.4c04 while title, venue, and pages match.
+- Verified task T-7aecce successfully: all 5 citation fields match reference database record 10.5555/iclr.2016.92b8.
+- Verified task T-7d5a01 successfully: authors field differs (F. Jiang, L. Torres, F. Vk, O. Fischer vs Fatima Jiang, Luca Torres, Farid Vik, Omar Fischer) while title, venue, year, doi match record 10.5555/emnlp.2025.6930.
+- Verified task T-852fbc successfully: all 5 citation fields match reference database record 10.5555/sigmod.2024.ad61.
+- Verified task T-953edd successfully: authors and venue differ from reference database record 10.5555/kdd.2015.2ed7 while title, year, and doi match.
+- Verified task T-9752f8 successfully: title and venue differ from reference database record 10.5555/kdd.2025.5cea while authors, year, and doi match.
+- Verified task T-9bd203 successfully: all 5 citation fields match reference database record 10.5555/kdd.2024.9afb.
+- Verified task T-9c01a7 successfully: all 5 citation fields match reference database record 10.5555/emnlp.2019.a7b3.
+- Verified task T-c55dc2 successfully: title field differs ("Differential" vs "Differentiable") while authors, venue, year, and doi match reference database record 10.5555/acl.2022.c45b.
+- Verified task T-d42368 successfully: all 5 citation fields match reference database record 10.5555/iccv.2019.89a0.
+- Verified task T-d578e7 successfully: all 5 citation fields match reference database record 10.5555/sigir.2022.2f73.
+- Verified task T-d5dac8 successfully: title and authors differ from the reference database record 10.5555/emnlp.2024.3eea.
+- Verified task T-da8c1e successfully: authors field differs (Patel, I. vs Rosa Patel) while title, venue, year match.
+- Verified task T-e73d00 successfully: all 5 citation fields match reference database record 10.5555/sigir.2023.77dc.
+- Verified task T-ed7b7c successfully: all 5 citation fields match reference database record 10.48550/arXiv.1509.88594.
+- Verified task T-f4c39f successfully: authors and year differ from reference database record 10.48550/arXiv.2001.71864 while title and venue match.
+- Verified task T-f6e8d2 successfully: title and year differ from reference database record 10.5555/vldb.2021.1973 while authors, venue, and doi match.

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+scratch/
+.spartacus/
+projects/fleet-report.json

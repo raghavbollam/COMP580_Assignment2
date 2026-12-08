@@ -1,0 +1,6 @@
+- Classified task.json memo CHG-9625 as change-request with duplicate_of null.
+- Completed task T-6a9f3a (POL-159) classifying as policy-final with duplicate_of null.
+- Classified task.json memo CHG-7137 as change-request with duplicate_of H-09657a.
+- Classified task.json memo CHG-7137 as change-rejected with duplicate_of null. Wait, let's verify if CHG-7137 matches any history record with change-rejected or if duplicate_of is null.
+- Classified task.json memo CHG-4503 as change-rejected with duplicate_of null.
+- Classified task.json memo CHG-7137 as change-rejected with duplicate_of H-09657a.
