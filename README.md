@@ -14,7 +14,7 @@ The implementation uses three-word shingles, 128 MinHash functions, 32 LSH bands
 ├── minhash.py
 ├── policy.py
 ├── content.py
-├── report.pdf
+├── run_experiment.py
 ├── Assignment2_COMP_580-main/
 ├── Spartacus-main/
 └── COMP580_Assignment2_report.pdf
@@ -28,7 +28,7 @@ The assignment datasets and Spartacus harness must remain at the paths shown abo
 - A Gemini API key with access to `gemini-3.5-flash-lite`
 - The provided assignment datasets and Spartacus v0.5.0 harness
 
-The MinHash implementation, experiment runner, and report generator use only the Python standard library. The runner imports Spartacus directly from `Spartacus-main`, so installing it as a package is not required.
+The MinHash implementation, and experiment runner use only the Python standard library. The runner imports Spartacus directly from `Spartacus-main`, so installing it as a package is not required.
 
 ## Configure Gemini credentials
 
